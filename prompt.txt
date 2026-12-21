@@ -1,0 +1,9 @@
+BOUNTY: What the Fridge Grumbles at 2 AM
+Slug: u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5
+Deadline: 2026-12-22T02:10:00Z. Gratis, GitHub-backed (repo_url+commit_sha wajib). Entry 3 dari maks 3. Teks maks 139 karakter, satu baris keluhan kulkas jam 2 pagi.
+Teks final PERSIS (91 karakter): The baking soda quit in June. Since then I've been absorbing your secrets and the onion.
+Judul entry: Baking Soda Quit in June
+Suffix: x7k2m9
+Repo: fridge-baking-soda-quit-x7k2m9
+Workdir: ~/workspace/makefun/fridge-e3-x7k2m9
+Kitdir: ~/workspace/makefun/fridge-e3-x7k2m9-kit
